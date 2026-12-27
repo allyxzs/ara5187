@@ -1,0 +1,10 @@
+name: ara5187
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Roguelikes Chronicler — roguelikes chronicler with timeline, milestones, notes and retrospective (ARA 5187, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5187:
+    main: src/main.cr
