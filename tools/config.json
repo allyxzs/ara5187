@@ -1,0 +1,33 @@
+{
+ "n": 5187,
+ "name": "Roguelikes Chronicler",
+ "function": "roguelikes chronicler with timeline, milestones, notes and retrospective",
+ "palette": "#fdffb6",
+ "layout": "pixel",
+ "port": 51870,
+ "defaults": [
+  38.0,
+  9.5,
+  3.0,
+  8.0
+ ],
+ "result": [
+  28.5,
+  3.56,
+  33.5,
+  25.0
+ ],
+ "inputs": [
+  "Memories to record (roguelike runs)",
+  "Already recorded",
+  "Recorded per week",
+  "Weeks of the retrospective"
+ ],
+ "outputs": [
+  "Still to record",
+  "Needed per week",
+  "Projected recorded",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M26 94 V58 h20 V34 h28 v24 h20 v36\" fill=\"none\" stroke=\"#fdffb6\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M46 94 V72 h28 v22\" fill=\"none\" stroke=\"#fdffb6\" stroke-width=\"5\"/><circle cx=\"60\" cy=\"48\" r=\"6\" fill=\"#fdffb6\"/><path d=\"M18 94 h84\" stroke=\"#fdffb6\" stroke-width=\"6\" stroke-linecap=\"round\"/></svg>"
+}
